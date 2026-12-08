@@ -87,6 +87,9 @@ debug/
 !plugins
 !plugins/
 !plugins/**
+!assets
+!assets/
+!assets/**
 # hard denylist — re-ignored even inside allowed directories
 auth*
 *token*

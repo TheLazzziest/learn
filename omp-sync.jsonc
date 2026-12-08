@@ -1,0 +1,21 @@
+{
+  // omp-settings-sync plugin configuration (read from the sync root).
+  // Security guards apply regardless; see plugin README.
+  // Background sync runs every 60s; this is the interval for *remote* checks.
+  "autoSyncIntervalMinutes": 1,
+  // Include machine hostname in auto-sync commit messages
+  "includeHostname": true,
+  // Warn when the sync remote is a public repository (defaults to true)
+  "warnOnPublicRemote": true,
+  // Extra paths tracked in addition to the plugin's allowlist
+  // (skills/, extensions/, agents/, plugins/, README.md, config.yml, ...).
+  // Cannot contain ".." or absolute paths. "assets" is tracked already via
+  // the outer repo's history; add entries here if new untracked top-level
+  // dirs should version with the profile.
+  "extraPaths": [
+    "assets"
+  ],
+  // If true, discard local changes in favor of remote on divergence.
+  // Keep false — safer to get an explicit /ompsync reset prompt instead.
+  "preferRemote": false
+}
