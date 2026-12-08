@@ -16,3 +16,8 @@ __pycache__/
 # Runtime state
 .memory/
 *.log
+
+# omp machine state — never commit (dbs, sessions, plugin state)
+agent/
+cache/
+debug/
