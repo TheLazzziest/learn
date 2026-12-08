@@ -1,0 +1,4 @@
+config.yml filter=omp-config-sync-yaml
+config.yaml filter=omp-config-sync-yaml
+settings.json filter=omp-config-sync-json
+mcp.json filter=omp-config-sync-json
